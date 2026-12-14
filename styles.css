@@ -11,4 +11,24 @@
 body {
   line-height: 1.5;
   min-height: 100dvh;
+  display: grid;
+  grid-template: minmax(100px, 1fr) 4fr / minmax(200px, 1fr) 4fr;
+  grid-template-areas: "sidebar header" "sidebar main-container";
+}
+
+.header {
+    background-color: lightgray;
+}
+
+.sidebar {
+    background-color: aqua;
+    grid-area: sidebar;
+
+    display: grid;
+    grid-template-rows: 3fr repeat(10, 2fr) 40%;
+    align-items: center;
+}
+
+.main-container {
+    background-color: gray;
 }
